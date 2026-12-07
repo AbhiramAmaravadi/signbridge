@@ -4,6 +4,7 @@ import { MediaShowcase } from './components/MediaShowcase';
 import { DeployFlow, PipelineFlow } from './components/Flows';
 import { DemoRecording, IntroVideo } from './components/Videos';
 import { HeroHand } from './components/HeroHand';
+import { SiteFooter } from './components/SiteFooter';
 import { useReveal } from './lib/useReveal';
 import { contextFromWords, emotionLabel, sceneLabel } from './lib/signContext';
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent, type SyntheticEvent } from 'react';
@@ -1121,7 +1122,7 @@ function App() {
       {activePage === 'team' && <Suspense fallback={<PageFallback />}><SponsorTeamShowcaseV3 /></Suspense>}
       </div>
 
-      <footer className="footer section-shell"><a className="brand-lockup" href="#overview" onClick={(e) => { e.preventDefault(); goToPage('overview'); }}><span className="brand-mark"><span /></span><span><strong>SignBridge</strong><small>Spatial AI for human connection</small></span></a><span>Built for a more expressive web.</span><a href="#overview" onClick={(e) => { e.preventDefault(); goToPage('overview'); }}>Back to top ↑</a></footer>
+      <SiteFooter onNavigate={goToPage} />
       <DeveloperModeToggle
         active={devMode}
         onToggle={() => setDevMode((active) => !active)}

@@ -17,6 +17,7 @@ import './styles/practice.css'
 import './styles/videos.css'
 import './styles/polish.css'
 import './styles/experience.css'
+import './styles/footer.css'
 import App from './App.tsx'
 import { warmUpBackend } from './config'
 
